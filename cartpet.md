@@ -4,6 +4,10 @@
 
 ![Наш ковёр](https://github.com/IvanTselikov/suz-lab1/blob/main/1.jpg)
 
+| Длина ковра | Ширина ковра |
+| - | - |
+| 5 | 3 |
+
 См. также:
 * [Гобелен](https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%B1%D0%B5%D0%BB%D0%B5%D0%BD)
 * [Половик](https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D0%BE%D0%B2%D0%B8%D0%BA)
